@@ -1,0 +1,168 @@
+@media only screen and (max-width: 1189px){
+  .kxkyseetd{
+    height: initial;
+  }
+}
+@media only screen and (max-width:991px){
+  .dkkwl55lkdWrp{
+    flex-direction: column;
+  }
+
+  .urrssed,
+  .urrsseddtc{
+    width: 100%;
+  }
+
+  .socials{
+    bottom: 0;
+  }
+}
+
+@media only screen and (max-width:900px){
+  .educate-meRow{
+    flex-direction: column;
+  }
+
+  .xmdmksl4dd .abt-me{
+    margin-bottom: auto;
+    font-size: 3.5em;
+  }
+
+  .kxkyseetd{
+    height: auto;
+    width: 85%;
+  }
+
+  .xmdmksl4dd form .input-box .input-field input, .xmdmksl4dd form .textareaField textarea
+  {
+    font-size: 1rem;
+  }
+}
+
+@media only screen and (max-width: 600px){
+  .xmdmksl4dd form{
+    max-width: 80%;
+  }
+
+  .abouttxx-imgg{
+    width: 20rem;
+    height: 20rem;
+  }
+
+  .xmdmksl4dd .abt-me{
+    font-size: 2.5rem;
+  }
+
+  .eduation-mCol .title{
+    font-size: 2rem;
+  }
+
+  .aboutMeCont h3{
+    font-size: 1.5rem;
+  }
+
+  .prject-work .card{
+    width: 100%;
+    height: 450px;
+  }
+}
+
+@media only screen and (max-width: 500px){
+  .volioWrap{
+    bottom: -10%;
+  }
+
+  .education-cnttzz
+  .__main__content__
+  .___year__ h3,.education-cnttzz .__main__content__ .___year__ i, .education-cnttzz .__main__content__ .___year__ span{
+    font-size: 1rem;
+  }
+
+  .PPOPoverWrapper
+  .ww-width{
+    width: 90%;
+  }
+
+  .n-sect-skills{
+    width: 150px;
+    height: 150px;
+    border-width: 3px;
+  }
+
+  .kxkyseetd .n-sect-skills:nth-child(3)
+  .animate .ele .rating h5,
+  .kxkyseetd .n-sect-skills:nth-child(4)
+  .animate .ele .rating h5{
+    font-size: 1.2rem;
+  }
+
+  .n-sect-skills .__section{
+    width: 130px;
+    height: 130px;
+  }
+  .rating h5{
+    font-size: 1.4em;
+  }
+}
+
+@media only screen and (max-width: 430px){
+  .xmdmksl4dd form{
+    max-width: 100%;
+  }
+
+
+  @media only screen and (max-width: 300px){
+    .volioWrap{
+      bottom: -5%;
+    }
+
+    .btns{
+      padding: 5px 4px;
+    }
+
+    .xmdmksl4dd .abt-me{
+      font-size: 2rem;
+    }
+
+    .xmdmksl4dd form
+    .input-box
+    .input-field
+    input,
+    .xmdmksl4dd
+    form
+    .textareaField
+    textarea{
+      border: .15rem solid var(--main-color);
+    }
+
+    .abouttxx-imgg{
+      width: 15rem;
+      height: 15rem;
+    }
+
+    .abouttxx-imgg img{
+      border: .15rem solid var(--main-color);
+    }
+    .abouttxx-imgg .spinAroundCircle{
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(0);
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border-top: .15rem solid var(--bg2-color);
+      border-bottom: .15rem solid var(--bg2-color);
+      border-right: .15rem solid var(--main-color);
+      border-left: .15rem solid var(--main-color);
+      /* animation: spin 2s linear infinite; */
+    }
+
+    .aboutMeCont h3{
+      font-size: 1.2rem;
+    }
+    .eduation-mCol .title{
+      font-size: 1.5rem;
+    }
+  }
+}
